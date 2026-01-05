@@ -1,5 +1,29 @@
 # 💫 About Me:
-i am completed my Bsc in computer science with 8.50 cgpa and <br>i am complete my 12 th in science i have PCMB group and i got 50% and <br>in my 10th i got 83.60 percentages. after my bsc i completed my java full <br>stack in Qspiders,hadapsar,pune <br>and i am skilled in sql, core java , advance java, webtech, and i have also<br>know about manual testing, i have hands of experience in solving sql quires,<br>and i wrote 50+ test senarios and i know how to track a defect in defect <br>tracking tool . totally i am skilled fresher student.<br>
+Name: Yogesh
+
+Location: Solapur, Maharashtra
+
+Completed B.Sc. in Computer Science with an overall CGPA of 8.50.
+
+Completed 12th standard (Science – PCMB) with 50%.
+
+Completed 10th standard with 83.60%.
+
+Successfully completed Java Full Stack Development training from QSpiders, Hadapsar, Pune.
+
+Skilled in SQL, Core Java, Advanced Java, and Web Technologies.
+
+Have knowledge of Manual Testing, including test cases and test scenarios.
+
+Hands-on experience in writing and executing SQL queries.
+
+Created and documented 50+ test scenarios based on application requirements.
+
+Experienced in defect identification, reporting, and tracking using defect tracking tools.
+
+A motivated and enthusiastic fresher, eager to start a career in the IT industry.
+
+Hobbies include playing Cricket and Badminton.
 
 
 ## 🌐 Socials:
